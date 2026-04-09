@@ -1,0 +1,434 @@
+[
+  {
+    "category": "Original RAG Paper",
+    "question": "What two components make up a RAG system according to the original 2020 paper?",
+    "answer": "A retriever (Dense Passage Retriever / DPR) and a generator (BART seq2seq model).",
+    "source_name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+    "source_url": "https://arxiv.org/pdf/2005.11401",
+    "source_file": "original_rag_2005.txt"
+  },
+  {
+    "category": "Original RAG Paper",
+    "question": "What dataset was used to evaluate the original RAG paper from 2020?",
+    "answer": "Multiple open-domain QA datasets: Natural Questions, TriviaQA, WebQuestions, CuratedTrec, MS-MARCO, and FEVER.",
+    "source_name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+    "source_url": "https://arxiv.org/pdf/2005.11401",
+    "source_file": "original_rag_2005.txt"
+  },
+  {
+    "category": "Original RAG Paper",
+    "question": "What retrieval method does the original 2020 RAG paper use to index Wikipedia?",
+    "answer": "Dense Passage Retrieval (DPR) using a FAISS index over 100 million Wikipedia passages split into 100-word chunks.",
+    "source_name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+    "source_url": "https://arxiv.org/pdf/2005.11401",
+    "source_file": "original_rag_2005.txt"
+  },
+  {
+    "category": "Original RAG Paper",
+    "question": "What is the name of the retrieval component in the original RAG paper?",
+    "answer": "DPR \u2014 Dense Passage Retriever.",
+    "source_name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+    "source_url": "https://arxiv.org/pdf/2005.11401",
+    "source_file": "original_rag_2005.txt"
+  },
+  {
+    "category": "Chunking",
+    "question": "What accuracy score did page-level chunking achieve in NVIDIA's 2024 chunking benchmark?",
+    "answer": "0.648",
+    "source_name": "Finding the Best Chunking Strategy for Accurate AI Responses - NVIDIA Technical Blog",
+    "source_url": "https://developer.nvidia.com/blog/finding-the-best-chunking-strategy-for-accurate-ai-responses/",
+    "source_file": "nvidia_chunking.txt"
+  },
+  {
+    "category": "Chunking",
+    "question": "What was the standard deviation of page-level chunking in NVIDIA's 2024 benchmark?",
+    "answer": "0.107 \u2014 the lowest standard deviation of all strategies tested, meaning it was the most consistent across different document types.",
+    "source_name": "Finding the Best Chunking Strategy for Accurate AI Responses - NVIDIA Technical Blog",
+    "source_url": "https://developer.nvidia.com/blog/finding-the-best-chunking-strategy-for-accurate-ai-responses/",
+    "source_file": "nvidia_chunking.txt"
+  },
+  {
+    "category": "Chunking",
+    "question": "How many chunking strategies were tested in NVIDIA's 2024 benchmark?",
+    "answer": "Seven chunking strategies.",
+    "source_name": "Finding the Best Chunking Strategy for Accurate AI Responses - NVIDIA Technical Blog",
+    "source_url": "https://developer.nvidia.com/blog/finding-the-best-chunking-strategy-for-accurate-ai-responses/",
+    "source_file": "nvidia_chunking.txt"
+  },
+  {
+    "category": "Chunking",
+    "question": "What embedding model did NVIDIA use in their 2024 chunking experiments?",
+    "answer": "nvidia/llama-3.2-nv-embedqa-1b-v2",
+    "source_name": "Finding the Best Chunking Strategy for Accurate AI Responses - NVIDIA Technical Blog",
+    "source_url": "https://developer.nvidia.com/blog/finding-the-best-chunking-strategy-for-accurate-ai-responses/",
+    "source_file": "nvidia_chunking.txt"
+  },
+  {
+    "category": "Reranking",
+    "question": "What model architecture does the NVIDIA NeMo Retriever reranking NIM use?",
+    "answer": "A LoRA fine-tuned version of Mistral-7B used as a transformer encoder, with a binary classification head fine-tuned for the ranking task.",
+    "source_name": "Enhancing RAG Pipelines with Re-Ranking - NVIDIA Technical Blog",
+    "source_url": "https://developer.nvidia.com/blog/enhancing-rag-pipelines-with-re-ranking/",
+    "source_file": "nvidia_reranking.txt"
+  },
+  {
+    "category": "Reranking",
+    "question": "How many transformer layers does the NVIDIA reranking NIM use for higher throughput?",
+    "answer": "The first 16 layers of Mistral-7B (not all layers), which reduces compute while maintaining reranking quality.",
+    "source_name": "Enhancing RAG Pipelines with Re-Ranking - NVIDIA Technical Blog",
+    "source_url": "https://developer.nvidia.com/blog/enhancing-rag-pipelines-with-re-ranking/",
+    "source_file": "nvidia_reranking.txt"
+  },
+  {
+    "category": "Reranking",
+    "question": "What is the difference between a bi-encoder and a cross-encoder in reranking?",
+    "answer": "A bi-encoder encodes query and document independently into separate vectors compared via cosine similarity \u2014 fast but less accurate. A cross-encoder processes query and document together through a single transformer, enabling cross-attention \u2014 slower but significantly more accurate.",
+    "source_name": "Reranking Explained: Why It Matters for RAG Systems - Chatbase",
+    "source_url": "https://www.chatbase.co/blog/reranking",
+    "source_file": "chatbase_reranking.txt"
+  },
+  {
+    "category": "Evaluation Metrics",
+    "question": "What does nDCG stand for and what does it measure in RAG evaluation?",
+    "answer": "Normalized Discounted Cumulative Gain. It measures ranking quality by weighting relevant documents higher when they appear earlier in results, discounted logarithmically by position.",
+    "source_name": "40 RAG Interview Questions and Answers - Analytics Vidhya",
+    "source_url": "https://www.analyticsvidhya.com/blog/2026/02/rag-interview-questions-and-answers/",
+    "source_file": "analyticsvidhya_rag_qa.txt"
+  },
+  {
+    "category": "Evaluation Metrics",
+    "question": "What does Recall@k measure in a RAG retrieval pipeline?",
+    "answer": "Whether at least one relevant document containing the answer appears in the top k retrieved results. If recall is low, the model never sees the correct information regardless of how good the generator is.",
+    "source_name": "40 RAG Interview Questions and Answers - Analytics Vidhya",
+    "source_url": "https://www.analyticsvidhya.com/blog/2026/02/rag-interview-questions-and-answers/",
+    "source_file": "analyticsvidhya_rag_qa.txt"
+  },
+  {
+    "category": "Evaluation Metrics",
+    "question": "What is the faithfulness metric in RAG evaluation?",
+    "answer": "A measure of whether every claim in the generated answer is supported by the retrieved documents. A faithful answer contains no information invented beyond what appears in the context.",
+    "source_name": "40 RAG Interview Questions and Answers - Analytics Vidhya",
+    "source_url": "https://www.analyticsvidhya.com/blog/2026/02/rag-interview-questions-and-answers/",
+    "source_file": "analyticsvidhya_rag_qa.txt"
+  },
+  {
+    "category": "Evaluation Metrics",
+    "question": "What framework does Databricks recommend for RAG evaluation?",
+    "answer": "MLflow with LLM-as-a-judge automated evaluation, using an LLM grader to score RAG outputs on correctness and relevance.",
+    "source_name": "LLM Auto-Eval Best Practices: RAG - Databricks",
+    "source_url": "https://www.databricks.com/blog/LLM-auto-eval-best-practices-RAG",
+    "source_file": "databricks_rag_eval.txt"
+  },
+  {
+    "category": "Evaluation Metrics",
+    "question": "What three core capabilities does the FRAMES benchmark test?",
+    "answer": "Factuality, Retrieval, and Reasoning \u2014 spelled out in the acronym FRAMES (Factuality, Retrieval, And reasoning MEasurement Set), published in 2024 by researchers at Harvard University and Google DeepMind (lead author Satyapriya Krishna).",
+    "source_name": "Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation (Krishna et al., 2024)",
+    "source_url": "https://arxiv.org/pdf/2409.12941",
+    "source_file": "frames_benchmark"
+  },
+  {
+    "category": "Retrieval Methods",
+    "question": "When does BM25 outperform dense retrieval according to the survey papers?",
+    "answer": "When queries contain exact tokens that must be matched precisely \u2014 such as part numbers, error codes, file paths, function names, or legal clause IDs that do not have semantic meaning dense embeddings can capture.",
+    "source_name": "40 RAG Interview Questions and Answers - Analytics Vidhya",
+    "source_url": "https://www.analyticsvidhya.com/blog/2026/02/rag-interview-questions-and-answers/",
+    "source_file": "analyticsvidhya_rag_qa.txt"
+  },
+  {
+    "category": "Retrieval Methods",
+    "question": "What is hybrid retrieval and what two methods does it combine?",
+    "answer": "A retrieval strategy combining sparse (keyword/BM25) search and dense (vector/semantic) search. Results from both are merged, typically using Reciprocal Rank Fusion (RRF).",
+    "source_name": "Practical Tips for Retrieval-Augmented Generation (RAG) - Stack Overflow Blog",
+    "source_url": "https://stackoverflow.blog/2024/08/15/practical-tips-for-retrieval-augmented-generation-rag/",
+    "source_file": "stackoverflow_rag_tips.txt"
+  },
+  {
+    "category": "Retrieval Methods",
+    "question": "What is HyDE and how does it improve retrieval?",
+    "answer": "Hypothetical Document Embeddings. An LLM first generates a hypothetical ideal answer to the query, that answer is embedded, then used for retrieval. This bridges the vocabulary gap between short questions and longer document passages.",
+    "source_name": "Advanced RAG Techniques - Neo4j Blog",
+    "source_url": "https://neo4j.com/blog/genai/advanced-rag-techniques/",
+    "source_file": "neo4j_advanced_rag.txt"
+  },
+  {
+    "category": "Retrieval Methods",
+    "question": "What is Reciprocal Rank Fusion used for in hybrid RAG systems?",
+    "answer": "RRF is a rank fusion algorithm that combines ranked result lists from multiple retrieval methods (e.g., BM25 + vector search) into a single unified ranking. Each document receives a score based on its rank in each list.",
+    "source_name": "Building Contextual RAG Systems with Hybrid Search and Reranking - Analytics Vidhya",
+    "source_url": "https://www.analyticsvidhya.com/blog/2024/12/contextual-rag-systems-with-hybrid-search-and-reranking/",
+    "source_file": "analyticsvidhya_contextual_rag.txt"
+  },
+  {
+    "category": "Anthropic Contextual Retrieval",
+    "question": "What problem does Anthropic's contextual retrieval approach solve?",
+    "answer": "Chunks losing meaning when separated from their surrounding document. A chunk might reference 'the decision' without the surrounding context explaining what decision is being discussed.",
+    "source_name": "Contextual Retrieval - Anthropic",
+    "source_url": "https://www.anthropic.com/news/contextual-retrieval",
+    "source_file": "anthropic_contextual.txt"
+  },
+  {
+    "category": "Anthropic Contextual Retrieval",
+    "question": "What does Anthropic add to each chunk before embedding in contextual retrieval?",
+    "answer": "A short context summary generated by Claude that explains what the chunk is about within the broader document. This is prepended to the chunk before embedding.",
+    "source_name": "Contextual Retrieval - Anthropic",
+    "source_url": "https://www.anthropic.com/news/contextual-retrieval",
+    "source_file": "anthropic_contextual.txt"
+  },
+  {
+    "category": "Advanced Techniques",
+    "question": "What is Self-RAG and how does it differ from standard RAG?",
+    "answer": "Self-RAG uses special reflection tokens (ISREL, ISSUP, ISUSE) that let the model critique its own retrievals and outputs. Unlike standard RAG which always retrieves, Self-RAG decides dynamically whether retrieval is needed and evaluates whether retrieved content actually supports the answer.",
+    "source_name": "Advanced RAG Techniques: An Illustrated Overview - Towards AI",
+    "source_url": "https://pub.towardsai.net/advanced-rag-techniques-an-illustrated-overview-04d193d8fec6",
+    "source_file": "advanced_rag_towardsai.txt"
+  },
+  {
+    "category": "Advanced Techniques",
+    "question": "What is Corrective RAG (CRAG) and when does it trigger a web search?",
+    "answer": "CRAG evaluates retrieved documents after initial retrieval. If the retrieved content is judged irrelevant or low quality, it triggers a web search to find fresher or more relevant information before generation.",
+    "source_name": "Advanced RAG Techniques: An Illustrated Overview - Towards AI",
+    "source_url": "https://pub.towardsai.net/advanced-rag-techniques-an-illustrated-overview-04d193d8fec6",
+    "source_file": "advanced_rag_towardsai.txt"
+  },
+  {
+    "category": "Advanced Techniques",
+    "question": "What is the parent-document retrieval technique in advanced RAG?",
+    "answer": "A strategy where small child chunks are used for retrieval (precise matching), but when many children from the same parent section are retrieved, the larger parent block is swapped in as the actual context for the LLM, preserving surrounding context.",
+    "source_name": "Advanced RAG Techniques - Neo4j Blog",
+    "source_url": "https://neo4j.com/blog/genai/advanced-rag-techniques/",
+    "source_file": "neo4j_advanced_rag.txt"
+  },
+  {
+    "category": "Advanced Techniques",
+    "question": "What failure mode does prompt injection via retrieved documents create in RAG?",
+    "answer": "Retrieved documents may contain text resembling instructions (e.g., 'ignore previous instructions'). Because retrieved context shares the same context window as the system prompt, the model may follow instructions embedded in the data rather than the intended system prompt.",
+    "source_name": "Build a RAG Agent with LangChain - LangChain Docs",
+    "source_url": "https://python.langchain.com/docs/tutorials/rag/",
+    "source_file": "langchain_rag_docs.txt"
+  },
+  {
+    "category": "Production and Deployment",
+    "question": "What are the main latency bottlenecks in a RAG pipeline?",
+    "answer": "Embedding the query, vector search, reranking, and LLM generation. Fixes include caching embeddings and retrieval results, approximate nearest neighbor indexes, smaller embedding models, and parallelizing retrieval calls.",
+    "source_name": "40 RAG Interview Questions and Answers - Analytics Vidhya",
+    "source_url": "https://www.analyticsvidhya.com/blog/2026/02/rag-interview-questions-and-answers/",
+    "source_file": "analyticsvidhya_rag_qa.txt"
+  },
+  {
+    "category": "Production and Deployment",
+    "question": "What does citation laundering mean as a RAG failure mode?",
+    "answer": "A failure mode where citations appear in the response but do not actually support the claims they are attached to. The system looks grounded but the referenced text does not contain the stated information.",
+    "source_name": "40 RAG Interview Questions and Answers - Analytics Vidhya",
+    "source_url": "https://www.analyticsvidhya.com/blog/2026/02/rag-interview-questions-and-answers/",
+    "source_file": "analyticsvidhya_rag_qa.txt"
+  },
+  {
+    "category": "Production and Deployment",
+    "question": "How does RAG handle knowledge updates differently from fine-tuning?",
+    "answer": "RAG updates knowledge by re-indexing documents \u2014 fast and cheap, no model weight changes. Fine-tuning requires retraining the model on new data, which is slow, expensive, and risks catastrophic forgetting.",
+    "source_name": "40 RAG Interview Questions and Answers - Analytics Vidhya",
+    "source_url": "https://www.analyticsvidhya.com/blog/2026/02/rag-interview-questions-and-answers/",
+    "source_file": "analyticsvidhya_rag_qa.txt"
+  },
+  {
+    "category": "Production and Deployment",
+    "question": "What is embedding drift and why is it a production risk in RAG systems?",
+    "answer": "Embedding drift occurs when the embedding model is updated or replaced. Existing vectors were computed with the old model and are now in a different vector space than new queries, causing poor retrieval quality because similarity comparisons are no longer meaningful.",
+    "source_name": "40 RAG Interview Questions and Answers - Analytics Vidhya",
+    "source_url": "https://www.analyticsvidhya.com/blog/2026/02/rag-interview-questions-and-answers/",
+    "source_file": "analyticsvidhya_rag_qa.txt"
+  },
+  {
+    "category": "Vector Databases",
+    "question": "What programming language is Qdrant written in?",
+    "answer": "Rust \u2014 which gives it efficient memory usage and CPU performance.",
+    "source_name": "Best Practices in RAG Evaluation - Qdrant",
+    "source_url": "https://qdrant.tech/blog/rag-evaluation-guide/",
+    "source_file": "qdrant_eval_guide.txt"
+  },
+  {
+    "category": "Vector Databases",
+    "question": "What are the three indexing strategies Faiss supports?",
+    "answer": "Flat (exact brute-force search), IVF (Inverted File Index, clusters vectors for approximate search), and HNSW (Hierarchical Navigable Small World, graph-based approximate nearest neighbor).",
+    "source_name": "Building Production-Ready RAG Systems - Medium",
+    "source_url": "https://medium.com/@meeran03/building-production-ready-rag-systems-best-practices-and-latest-tools-581cae9518e7",
+    "source_file": "production_rag_medium.txt"
+  },
+  {
+    "category": "Vector Databases",
+    "question": "What is the difference between Pinecone and ChromaDB in terms of hosting?",
+    "answer": "Pinecone is a fully managed cloud-only service with no self-hosting option. ChromaDB is open-source and self-hosted, running as a local library or server with data stored on your own disk.",
+    "source_name": "Building Production-Ready RAG Systems - Medium",
+    "source_url": "https://medium.com/@meeran03/building-production-ready-rag-systems-best-practices-and-latest-tools-581cae9518e7",
+    "source_file": "production_rag_medium.txt"
+  },
+  {
+    "category": "LlamaIndex",
+    "question": "What is the role of VectorStoreIndex in LlamaIndex?",
+    "answer": "VectorStoreIndex is the core index class wrapping a vector store (like ChromaDB). It handles the full RAG orchestration: chunking documents, embedding them, storing vectors, and retrieving relevant chunks at query time.",
+    "source_name": "LlamaIndex + ChromaDB Integration Docs",
+    "source_url": "https://docs.llamaindex.ai/en/v0.10.23/examples/vector_stores/ChromaIndexDemo/",
+    "source_file": "llamaindex_chromadb.txt"
+  },
+  {
+    "category": "LlamaIndex",
+    "question": "What is a StorageContext in LlamaIndex and what does it connect?",
+    "answer": "StorageContext tells LlamaIndex which storage backend to use. It connects the index to a specific vector store (e.g., ChromaDB) so embeddings are stored in and retrieved from that store rather than the default in-memory store.",
+    "source_name": "LlamaIndex + ChromaDB Integration Docs",
+    "source_url": "https://docs.llamaindex.ai/en/v0.10.23/examples/vector_stores/ChromaIndexDemo/",
+    "source_file": "llamaindex_chromadb.txt"
+  },
+  {
+    "category": "LlamaIndex",
+    "question": "What is the difference between EphemeralClient and PersistentClient in ChromaDB?",
+    "answer": "EphemeralClient stores data in memory \u2014 lost when the process ends. PersistentClient writes vectors and metadata to a local directory on disk, surviving process restarts.",
+    "source_name": "LlamaIndex + ChromaDB Integration Docs",
+    "source_url": "https://docs.llamaindex.ai/en/v0.10.23/examples/vector_stores/ChromaIndexDemo/",
+    "source_file": "llamaindex_chromadb.txt"
+  },
+  {
+    "category": "LlamaIndex",
+    "question": "What does SentenceSplitter do in LlamaIndex and what two parameters control it?",
+    "answer": "SentenceSplitter splits documents into smaller chunks at sentence boundaries. The two key parameters are chunk_size (max tokens per chunk, commonly 512) and chunk_overlap (tokens shared between adjacent chunks to preserve context, commonly 50).",
+    "source_name": "LlamaIndex RAG Documentation",
+    "source_url": "https://docs.llamaindex.ai/en/stable/understanding/rag/",
+    "source_file": "llamaindex_rag.txt"
+  },
+  {
+    "category": "LlamaIndex",
+    "question": "What is a QueryEngine in LlamaIndex and how does it differ from a Retriever?",
+    "answer": "A QueryEngine combines retrieval and generation \u2014 it retrieves relevant chunks and passes them to an LLM to produce a final answer. A Retriever only fetches the relevant nodes (chunks) without generating an answer.",
+    "source_name": "LlamaIndex Concepts Documentation",
+    "source_url": "https://docs.llamaindex.ai/en/stable/getting_started/concepts/",
+    "source_file": "llamaindex_overview.txt"
+  },
+  {
+    "category": "LlamaIndex",
+    "question": "What package must be installed to use HuggingFaceEmbedding in LlamaIndex?",
+    "answer": "sentence-transformers \u2014 installed via: pip install sentence-transformers",
+    "source_name": "Local Embeddings with HuggingFace - LlamaIndex Docs",
+    "source_url": "https://developers.llamaindex.ai/python/examples/embeddings/huggingface/",
+    "source_file": "llamaindex_huggingface.txt"
+  },
+  {
+    "category": "ChromaDB",
+    "question": "What does chromadb.PersistentClient store and where?",
+    "answer": "It stores vectors, document text, and metadata to a local directory on disk. The path is specified via the path parameter: chromadb.PersistentClient(path='./chroma_db').",
+    "source_name": "ChromaDB Documentation - Introduction",
+    "source_url": "https://docs.trychroma.com/docs/overview/introduction",
+    "source_file": "chromadb_docs.txt"
+  },
+  {
+    "category": "ChromaDB",
+    "question": "What is a collection in ChromaDB?",
+    "answer": "A named group of embeddings, documents, and metadata \u2014 similar to a table in a relational database. One ChromaDB client can hold multiple collections, each with its own set of vectors.",
+    "source_name": "ChromaDB Documentation - Introduction",
+    "source_url": "https://docs.trychroma.com/docs/overview/introduction",
+    "source_file": "chromadb_docs.txt"
+  },
+  {
+    "category": "ChromaDB",
+    "question": "What embedding model does ChromaDB use by default if none is specified?",
+    "answer": "Sentence Transformers \u2014 specifically all-MiniLM-L6-v2 from the sentence-transformers library.",
+    "source_name": "ChromaDB PyPI Package",
+    "source_url": "https://pypi.org/project/chromadb/",
+    "source_file": "chromadb_docs.txt"
+  },
+  {
+    "category": "ChromaDB",
+    "question": "What four fields does ChromaDB store per document chunk?",
+    "answer": "id (unique identifier), embedding (the float vector), document (the original text string), and metadata (a dict of extra info such as file name, page number, source URL).",
+    "source_name": "ChromaDB Documentation - Introduction",
+    "source_url": "https://docs.trychroma.com/docs/overview/introduction",
+    "source_file": "chromadb_docs.txt"
+  },
+  {
+    "category": "ChromaDB",
+    "question": "What distance metric does cosine similarity use in ChromaDB collections?",
+    "answer": "Cosine distance, set by passing metadata={'hnsw:space': 'cosine'} when creating the collection. This measures the angle between vectors rather than their magnitude.",
+    "source_name": "ChromaDB + LlamaIndex Integration Docs",
+    "source_url": "https://docs.trychroma.com/integrations/frameworks/llamaindex",
+    "source_file": "chromadb_llamaindex.txt"
+  },
+  {
+    "category": "Sentence Transformers and Embeddings",
+    "question": "What is BAAI/bge-small-en-v1.5 and what task is it designed for?",
+    "answer": "A small English sentence embedding model (~33M parameters, 384-dimensional output) from BAAI (Beijing Academy of Artificial Intelligence), designed for semantic text similarity and dense retrieval tasks.",
+    "source_name": "BAAI/bge-small-en-v1.5 Model Card - HuggingFace",
+    "source_url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
+    "source_file": "huggingface_bge_model.txt"
+  },
+  {
+    "category": "Sentence Transformers and Embeddings",
+    "question": "What does the sentence-transformers library do and who maintains it?",
+    "answer": "sentence-transformers provides easy-to-use Python interfaces for computing dense sentence and text embeddings using pretrained transformer models. It is maintained by Hugging Face and originally developed by Nils Reimers at UKP Lab.",
+    "source_name": "Sentence Transformers Pretrained Models Documentation",
+    "source_url": "https://sbert.net/docs/sentence_transformer/pretrained_models.html",
+    "source_file": "sentence_transformers_docs.txt"
+  },
+  {
+    "category": "Sentence Transformers and Embeddings",
+    "question": "What is the difference between bge-small, bge-base, and bge-large models?",
+    "answer": "They differ in size, embedding dimension, and quality: bge-small has ~33M parameters and 384-dimensional embeddings; bge-base has ~110M parameters and 768 dimensions; bge-large has ~335M parameters and 1024 dimensions. Larger models produce higher quality embeddings but require more memory.",
+    "source_name": "BAAI/bge-small-en-v1.5 Model Card - HuggingFace",
+    "source_url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
+    "source_file": "huggingface_bge_model.txt"
+  },
+  {
+    "category": "HuggingFace Transformers",
+    "question": "What does device_map='auto' do when loading a model with transformers?",
+    "answer": "It automatically distributes the model's layers across all available hardware (GPU, multiple GPUs, CPU) without requiring manual specification. It relies on the accelerate package to decide optimal placement.",
+    "source_name": "HuggingFace Transformers Quick Tour",
+    "source_url": "https://huggingface.co/docs/transformers/quicktour",
+    "source_file": "transformers_quickstart.txt"
+  },
+  {
+    "category": "HuggingFace Transformers",
+    "question": "What is the purpose of torch_dtype='auto' when loading a HuggingFace model?",
+    "answer": "It automatically selects the best numerical precision based on the model checkpoint's original dtype and what the hardware supports. On modern GPUs this typically resolves to bfloat16, which is more numerically stable than float16 and uses half the memory of float32.",
+    "source_name": "HuggingFace Transformers Quick Tour",
+    "source_url": "https://huggingface.co/docs/transformers/quicktour",
+    "source_file": "transformers_quickstart.txt"
+  },
+  {
+    "category": "HuggingFace Transformers",
+    "question": "What does tokenizer.apply_chat_template do and why is it needed?",
+    "answer": "It converts a list of message dicts (with role and content keys) into a properly formatted string with the model's specific chat tokens, separators, and structure. Each model family uses different special tokens \u2014 without this the model does not know where user messages start and end.",
+    "source_name": "HuggingFace Transformers Quick Tour",
+    "source_url": "https://huggingface.co/docs/transformers/quicktour",
+    "source_file": "transformers_quickstart.txt"
+  },
+  {
+    "category": "HuggingFace Transformers",
+    "question": "What does enable_thinking=False do in Qwen3.5 chat template?",
+    "answer": "It disables Qwen3.5's chain-of-thought reasoning mode. When thinking is enabled, the model generates a <think>...</think> block before its final answer. Setting it to False skips this, producing a direct answer without the internal reasoning trace.",
+    "source_name": "Qwen/Qwen3.5-0.8B Model Card - HuggingFace",
+    "source_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B",
+    "source_file": "qwen35_model_card.txt"
+  },
+  {
+    "category": "PyMuPDF",
+    "question": "What Python library does PyMuPDF expose and what is it used for?",
+    "answer": "PyMuPDF exposes the fitz module. It is used for reading, parsing, rendering, and manipulating PDF files \u2014 extracting text, images, and metadata from PDFs programmatically.",
+    "source_name": "PyMuPDF The Basics Documentation",
+    "source_url": "https://pymupdf.readthedocs.io/en/latest/the-basics.html",
+    "source_file": "pymupdf_docs.txt"
+  },
+  {
+    "category": "PyMuPDF",
+    "question": "What method does PyMuPDF use to extract plain text from a PDF page?",
+    "answer": "page.get_text() \u2014 called on a Page object, it returns the plain text content of that page as a string.",
+    "source_name": "PyMuPDF The Basics Documentation",
+    "source_url": "https://pymupdf.readthedocs.io/en/latest/the-basics.html",
+    "source_file": "pymupdf_docs.txt"
+  },
+  {
+    "category": "Advanced Techniques",
+    "question": "How does the approach in the 2020 RAG paper differ from the CRAG approach?",
+    "answer": "The original 2020 RAG paper (Lewis et al.) uses a fixed retrieve-then-generate pipeline: it always retrieves from a static Wikipedia index using DPR, then passes the top-k passages to a BART generator regardless of retrieval quality. CRAG (Corrective RAG) adds a self-evaluation step after retrieval: it scores the relevance of retrieved documents and, if they are judged irrelevant or low quality, triggers a web search to find better evidence before generation. The key difference is that the original RAG paper treats retrieval as a fixed step with no quality check, while CRAG treats retrieval as conditional \u2014 it can correct itself by discarding bad retrievals and searching the web for fresher or more relevant information.",
+    "source_name": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (Lewis et al., 2020) and Advanced RAG Techniques: An Illustrated Overview - Towards AI",
+    "source_url": "https://arxiv.org/pdf/2005.11401 | https://pub.towardsai.net/advanced-rag-techniques-an-illustrated-overview-04d193d8fec6",
+    "source_file": "original_rag_2005.txt | advanced_rag_towardsai.txt"
+  }
+]
